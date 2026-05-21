@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compiler, Coding Agents and One-Shot Build — Danni Hou</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: #FFFCF0;
+      color: #100F0F;
+      font-family: 'Outfit', sans-serif;
+      font-size: 18px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 675px; margin: 0 auto; padding: 0 24px; }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 32px;
+      padding-bottom: 48px;
+    }
+    .site-name a { font-weight: 600; color: #AF3029; text-decoration: none; }
+    .nav-links { display: flex; gap: 20px; list-style: none; }
+    .nav-links a {
+      color: #100F0F;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: #AF3029; }
+    a { color: #AF3029; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { opacity: 0.8; }
+
+    /* ── Article ── */
+    .article-header { margin-bottom: 48px; }
+    .article-title {
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #AF3029;
+      margin-bottom: 12px;
+    }
+    .article-date {
+      font-size: 14px;
+      color: #6F6E69;
+      text-transform: uppercase;
+    }
+    .article-body p {
+      margin-bottom: 24px;
+    }
+    .article-body strong {
+      font-weight: 600;
+    }
+    .article-body ol, .article-body ul {
+      margin-bottom: 24px;
+      padding-left: 24px;
+    }
+    .article-body li {
+      margin-bottom: 8px;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 48px;
+      margin-bottom: 80px;
+      color: #AF3029;
+      text-decoration: none;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    footer { padding: 40px 0; color: #6F6E69; font-size: 14px; }
+
+    @media (max-width: 600px) {
+      nav { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .article-title { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="site-name"><a href="../index.html">Danni Hou</a></div>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#writing">Writing</a></li>
+        <li><a href="../index.html#bookshelf">Bookshelf</a></li>
+      </ul>
+    </nav>
+
+    <article>
+      <div class="article-header">
+        <h1 class="article-title">Compiler, Coding Agents and One-Shot Build</h1>
+        <span class="article-date">May 21, 2026</span>
+      </div>
+
+      <div class="article-body">
+        <p>I was listening to this episode of Lenny's podcast where Caitlin Kalinowski, a hardware professional, said that the difference between hardware and software is that you can only compile 4–5 times throughout the product lifecycle. The whole development process has to be planned out better ahead, and unavoidably a lot less 'agile' than their software siblings.</p>
+
+        <p><strong>Compiler, or the lack thereof</strong></p>
+
+        <p>I started learning coding 20 years ago (!!), before I had access to the internet. I remember reading the news about Google pulling out of China in primary school, and I did not think it had anything to do with the programs I was taught to write for rotating the turtles. In the coding summer camp, I met my best friend, and together we took exams where you write code (in Pascal — has anyone heard of that?) using pen and paper. No compiler was allowed during the exam, nor was the teacher using one to check and grade us. Insane as it sounds, it ingrained thoughtfulness, attention to detail, and a lot of frustration (and tolerance of such) into how I write programs.</p>
+
+        <p>From there on, I continued to go to coding camps across my middle school years and met more smart friends. I learned OOP, algorithms, and computer architecture in my engineering degree's common core, and did my thesis in autonomous vehicles' traffic prediction working with an open-source simulator. To be fair, I did well enough, winning prizes and scoring straight As. But I was never really fanatic about building things. I'd attribute that to the disproportionate negative feedback I received early on: things break easily, and you have to think almost too much before you start.</p>
+
+        <p><strong>IDEs, coding agents, and English as the new programming language</strong></p>
+
+        <p>Across the years, I'd have these intensive coding phases, where I'd get more hands-on. They're spaced out enough that almost every time I'd need to update my Python version and get a new IDE reinstalled before writing any code, yet close enough to each other that I haven't completely forgotten how to do pip install. Then as a technical product manager, I built prototypes and personal projects, but stayed in my lane when it comes to production systems. I thought I'd keep going like this, until the coding agents arrived.</p>
+
+        <p>I started using ChatGPT to debug my code in summer 2024 while learning Qiskit. And by late 2025, coding agents had effectively jailbroken from the billboards in SF, and become so popular amongst my dev friends. In March 2026, when I left Traveloka, I decided to dedicate some time to building my own product.</p>
+
+        <p>I did not know what I wanted to build. What I did know:</p>
+        <ol>
+          <li>I wanted to build something that solves my own problems, top of which is to create a rhythm for deep work</li>
+          <li>It had to be something that does not monetise users' attention</li>
+        </ol>
+
+        <p>And so I began.</p>
+      </div>
+
+      <a href="../index.html#writing" class="back-link">← Back to writing</a>
+    </article>
+
+    <footer>
+      &copy; 2026 Danni Hou
+    </footer>
+  </div>
+</body>
+</html>
